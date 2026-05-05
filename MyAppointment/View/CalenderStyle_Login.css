@@ -1,0 +1,130 @@
+:root {
+    --primary-color: #1a73e8;
+    --hover-color: #1557b0;
+    --danger-color: #d93025;
+    --success-color: #0f9d58;
+    --bg-color: #f8f9fa;
+    --border-color: #dadce0;
+    --text-main: #202124;
+    --text-muted: #5f6368;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-container {
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Ép cứng chiều rộng cho thẻ form */
+.login-card {
+    background: #fff;
+    padding: 40px 50px;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+    width: 500px;
+    max-width: 90vw;
+    text-align: center;
+}
+
+.login-card h2 { 
+    color: var(--text-main); 
+    margin-bottom: 10px; 
+    font-size: 28px;
+}
+
+.login-card p {
+    color: var(--text-muted);
+    font-size: 14px;
+    margin-bottom: 24px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 15px 20px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-group input:focus { 
+    border-color: var(--primary-color); 
+    box-shadow: 0 0 0 3px rgba(26, 115, 232, 0.2);
+}
+
+.btn-primary {
+    width: 100%;
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 6px;
+    font-size: 18px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn-primary:hover {
+    background: var(--hover-color);
+}
+
+.btn-primary:disabled {
+    background: var(--border-color);
+    cursor: not-allowed;
+}
+
+.error-msg {
+    color: var(--danger-color);
+    margin-top: 15px;
+    font-size: 14px;
+    background: #fce8e6;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+.success-msg {
+    color: var(--success-color) !important;
+    background: #e6f4ea !important;
+}
+
+.toggle-text {
+    margin-top: 20px !important;
+    margin-bottom: 0 !important;
+}
+
+.toggle-text a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.toggle-text a:hover {
+    text-decoration: underline;
+}
+
+.hidden {
+    display: none !important;
+}

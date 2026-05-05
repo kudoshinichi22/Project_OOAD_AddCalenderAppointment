@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng nhập & Đăng ký - My Calendar</title>
+    <link rel="stylesheet" href="CalenderStyle_Login.css">
+</head>
+<body>
+    <div class="login-container">
+        <!-- Khu vực Form Đăng Nhập -->
+        <div class="login-card" id="login-section">
+            <h2>Đăng nhập</h2>
+            <p>Vào hệ thống quản lý lịch hẹn</p>
+            
+            <form id="login-form">
+                <div class="form-group">
+                    <input type="text" id="login-name" required placeholder="Họ và tên">
+                </div>
+                <div class="form-group">
+                    <input type="text" id="login-phone" required placeholder="Số điện thoại">
+                </div>
+                <button type="submit" class="btn-primary" id="btn-login">Đăng nhập</button>
+            </form>
+            
+            <div id="login-error" class="error-msg hidden">Thông tin không chính xác!</div>
+            <p class="toggle-text">Chưa có tài khoản? <a href="#" id="go-to-register">Đăng ký ngay</a></p>
+        </div>
+
+        <!-- Khu vực Form Đăng Ký (Mặc định ẩn) -->
+        <div class="login-card hidden" id="register-section">
+            <h2>Đăng ký tài khoản</h2>
+            <p>Tạo tài khoản mới để sử dụng</p>
+            
+            <form id="register-form">
+                <div class="form-group">
+                    <input type="text" id="reg-name" required placeholder="Họ và tên">
+                </div>
+                <div class="form-group">
+                    <input type="text" id="reg-phone" required placeholder="Số điện thoại">
+                </div>
+                <button type="submit" class="btn-primary" id="btn-register">Đăng ký</button>
+            </form>
+            
+            <div id="reg-msg" class="error-msg hidden"></div>
+            <p class="toggle-text">Đã có tài khoản? <a href="#" id="go-to-login">Quay lại Đăng nhập</a></p>
+        </div>
+    </div>
+
+    <script src="CLDer_Login.js"></script>
+</body>
+</html>
